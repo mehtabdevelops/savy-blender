@@ -1,0 +1,61 @@
+.section { padding: 60px 24px 80px; display: flex; justify-content: center; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; max-width: 800px; }
+
+/* NEUMORPHIC raised card */
+.card {
+  background: var(--bg);
+  border-radius: 20px; padding: 26px;
+  box-shadow: var(--neu-raised);
+  transition: box-shadow .25s;
+}
+.card:hover { box-shadow: 8px 8px 18px rgba(180,172,160,.6), -8px -8px 18px rgba(255,255,255,.9); }
+.cardLabel {
+  font-size: 10px; font-weight: 600; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--grey2); margin-bottom: 18px;
+  font-family: var(--mono);
+}
+
+.chatCol { display: flex; flex-direction: column; gap: 10px; min-height: 100px; }
+.bubbleU {
+  background: var(--flame); color: #fff;
+  padding: 9px 13px; border-radius: 14px 14px 4px 14px;
+  font-size: 13px; align-self: flex-end; max-width: 85%;
+  box-shadow: 2px 2px 8px rgba(232,93,4,.25);
+}
+.bubbleS {
+  background: var(--bg); color: var(--dark);
+  padding: 9px 13px; border-radius: 14px 14px 14px 4px;
+  font-size: 13px; align-self: flex-start; min-width: 60px; min-height: 36px;
+  display: flex; align-items: center; box-shadow: var(--neu-inset);
+}
+.dots { display: flex; gap: 4px; align-items: center; }
+.dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--grey2); display: block; animation: bounce 1.1s infinite; }
+.dots span:nth-child(2){animation-delay:.18s}
+.dots span:nth-child(3){animation-delay:.36s}
+@keyframes bounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-4px)}}
+
+.arcWrap { position: relative; display: flex; align-items: center; justify-content: center; margin-top: 4px; }
+.arcOver { position: absolute; text-align: center; }
+.arcN { font-family: var(--serif); font-size: 34px; font-weight: 400; color: var(--dark); line-height: 1; }
+.arcSub { font-size: 11px; color: var(--grey2); margin-top: 2px; font-family: var(--mono); }
+
+.stat4 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sbox { background: var(--bg); border-radius: 14px; padding: 14px 10px; text-align: center; box-shadow: var(--neu-inset); }
+.sn { font-family: var(--serif); font-size: 22px; font-weight: 400; color: var(--dark); line-height: 1; margin-bottom: 4px; }
+.sl { font-size: 11px; color: var(--grey); font-family: var(--mono); }
+
+.pipe { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; }
+.pipeGroup { display: flex; align-items: center; flex: 1; }
+.pstep { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; }
+.picon {
+  width: 46px; height: 46px; border-radius: 14px;
+  background: var(--bg); box-shadow: var(--neu-raised-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 19px; transition: all .3s;
+}
+.piconOn { box-shadow: var(--neu-inset); background: var(--flameSoft); }
+.pdot { width: 6px; height: 6px; border-radius: 50%; background: var(--flame); transition: opacity .3s; }
+.plbl { font-size: 10px; color: var(--grey); text-align: center; line-height: 1.3; }
+.parr { flex-shrink: 0; width: 16px; height: 1.5px; background: var(--border2); position: relative; margin-bottom: 30px; }
+.parr::after { content:''; position: absolute; right: -3px; top: -3px; border-left: 5px solid var(--border2); border-top: 3px solid transparent; border-bottom: 3px solid transparent; }
+@media(max-width:680px){ .grid { grid-template-columns: 1fr; } }

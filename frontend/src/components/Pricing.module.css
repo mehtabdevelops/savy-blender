@@ -1,0 +1,26 @@
+.section { padding: 100px 24px; }
+.inner { max-width: 860px; margin: 0 auto; }
+.label { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--flame); margin-bottom: 14px; }
+.h2 { font-family: var(--sans); font-weight: 300; font-size: clamp(32px,5vw,54px); color: var(--dark); line-height: 1.08; letter-spacing: -.02em; margin-bottom: 12px; }
+.h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--flame); }
+.sub { color: var(--grey); font-size: 16px; margin-bottom: 60px; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.card { background: var(--bg); border-radius: 20px; padding: 34px; box-shadow: var(--neu-raised); }
+.pro { box-shadow: 8px 8px 20px rgba(180,172,160,.55), -8px -8px 20px rgba(255,255,255,.85), inset 0 0 0 1.5px var(--flame); }
+.planRow { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.planName { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--dark); text-transform: uppercase; letter-spacing: .06em; }
+.pill { font-size: 11px; font-weight: 500; background: var(--bg); color: var(--grey); padding: 4px 11px; border-radius: 100px; box-shadow: var(--neu-inset); }
+.pillPro { background: var(--flameSoft); color: var(--flame); box-shadow: none; }
+.price { font-family: var(--serif); font-size: 48px; font-weight: 400; color: var(--dark); line-height: 1; margin-bottom: 28px; }
+.price span { font-family: var(--mono); font-size: 14px; color: var(--grey); }
+.feats { list-style: none; margin-bottom: 28px; }
+.feats li { font-size: 13px; color: var(--text); padding: 9px 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
+.feats li:last-child { border-bottom: none; }
+.feats li::before { content: '✓'; color: var(--flame); font-weight: 600; flex-shrink: 0; }
+.btn { display: block; width: 100%; padding: 13px; border-radius: 12px; font-size: 14px; font-weight: 500; text-align: center; transition: all .2s; cursor: pointer; }
+.btnFree { background: var(--bg); color: var(--dark); box-shadow: var(--neu-raised-sm); }
+.btnFree:hover { box-shadow: var(--neu-inset); }
+.btnPro { background: var(--flame); color: #fff; box-shadow: 4px 4px 12px rgba(232,93,4,.3); }
+.btnPro:hover { color: #fff; transform: translateY(-2px); box-shadow: 6px 8px 18px rgba(232,93,4,.4); }
+@media(max-width:600px){ .cards { grid-template-columns: 1fr; } }
